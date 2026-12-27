@@ -4,6 +4,8 @@ A short script that finds wrong code from [Solang](https://github.com/hyperledge
 
 It writes random Solidity functions, builds them two times (with and without Solang's own optimizer), runs both builds and compares the answers. The two builds should always agree. On the commit below, 29 of 100 functions do not.
 
+Video (English, 12 minutes): https://youtu.be/Qfp_-ZlzwY4
+
 ## Setup
 
 Tested on Linux x86-64 with Python 3.12 and Node 22. Rust 1.90 or newer builds Solang. The commands are in [setup.sh](setup.sh). Open a terminal in the folder that contains this one and paste them there, do not run it as a script. At the end you are back in `two-answers`. The video uses Solang commit `d75ab51a`, the main branch on December 24, 2026.
